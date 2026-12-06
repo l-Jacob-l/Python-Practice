@@ -1,6 +1,6 @@
 # Python Practice
 
-Short Python exercises I wrote in 2024 while learning core algorithms and data structures.
+Short Python exercises I wrote in 2022 while learning core algorithms and data structures.
 
 | File | What it covers |
 |---|---|
